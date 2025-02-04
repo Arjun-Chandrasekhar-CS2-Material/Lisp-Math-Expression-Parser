@@ -20,7 +20,7 @@ test {
 
 jar {
     manifest {
-        attributes 'Main-Class': 'XXX.XXX'
+        attributes 'Main-Class': 'lisp.LispMathParser'
     }
-    archiveFileName="CS2Lab-XXX.jar"
+    archiveFileName="CS2Project-LispMathParser.jar"
 }
