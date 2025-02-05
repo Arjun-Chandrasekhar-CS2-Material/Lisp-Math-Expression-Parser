@@ -49,16 +49,16 @@ class LispMathParserTest {
 
     @Test
     void testNestedExpressions() {
-        assertEquals(10.0, parser.evaluate("(+ (* 2 3) (- 10 4))"));
+        assertEquals(12.0, parser.evaluate("(+ (* 2 3) (- 10 4))"));
         assertEquals(8.0, parser.evaluate("(+ 2 (* 2 3))"));
-        assertEquals(14.0, parser.evaluate("(+ (* 2 (+ 1 2)) (- 20 10))"));
+        assertEquals(16.0, parser.evaluate("(+ (* 2 (+ 1 2)) (- 20 10))"));
     }
 
     @Test
     void testDeeplyNestedExpressions() {
-        assertEquals(30.0, parser.evaluate("(+ (* 2 (+ 3 (* 2 2))) (- (* 5 4) 10))"));
-        assertEquals(50.0, parser.evaluate("(+ (* 2 (* 3 (+ 4 6))) (/ 100 2))"));
-        assertEquals(42.0, parser.evaluate("(* (+ 2 3) (- 10 2) (/ 84 12))"));
+        assertEquals(24.0, parser.evaluate("(+ (* 2 (+ 3 (* 2 2))) (- (* 5 4) 10))"));
+        assertEquals(110.0, parser.evaluate("(+ (* 2 (* 3 (+ 4 6))) (/ 100 2))"));
+        assertEquals(280.0, parser.evaluate("(* (+ 2 3) (- 10 2) (/ 84 12))"));
     }
 
     @Test
@@ -100,6 +100,6 @@ class LispMathParserTest {
     void testMultipleOperations() {
         assertEquals(11.0, parser.evaluate("(+ 1 (* 2 3) 4)"));
         assertEquals(2.5, parser.evaluate("(/ (+ 10 2) 5)"));
-        assertEquals(100.0, parser.evaluate("(* (+ 2 3) (- 10 5) (/ 100 5))"));
+        assertEquals(500.0, parser.evaluate("(* (+ 2 3) (- 10 5) (/ 100 5))"));
     }
 }
