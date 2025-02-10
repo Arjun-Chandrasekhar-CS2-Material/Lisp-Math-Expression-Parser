@@ -1,13 +1,12 @@
-# Template repository
+# Lisp Math Expression Parser project
 
-This is a template from which to create new CS2 assignment repositories. When you create one follow the following checklist:
+In this project you will practice using a stack to implement efficient text parsing algorithms.
 
-- [ ] Update the jar attribute in `build.gradle` to use the correct main file, and rename the jar output
-- [ ] Insert the correct jar file name in `run.bash`
+Here is the [project writeup](https://docs.google.com/document/d/1qRubDadAleS9bOBtoDCM_UpWyt4o5NsTjlRgdSRdTSk/edit?usp=sharing).
 
 ## Code to Write
 
-Fill this in
+Fill in the `evaluate` method of the `LispMathParser` class. You will very likely need to add some helper methods as well.
 
 ## Unit Testing
 
@@ -20,7 +19,7 @@ gradle test
 
 Sometimes a test won't pass, and you don't understand why. In these situations, it can be helpful to run the code without testing it.
 Perhaps you want to add print statements to the code that output the values of variables for the sake of troubleshooting. There is a
-`main` method inside of the class `CustomStringMain.java` that is empty. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
+`main` method inside of the class `LispMathParser.java` that has some boilerplate code. You can add any code here that you want. In order to compile and run that main method in the terminal, execute this command:
 ```
 bash run.bash
 ```
