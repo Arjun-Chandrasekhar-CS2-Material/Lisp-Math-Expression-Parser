@@ -78,8 +78,8 @@ class LispMathParserTest {
         assertThrows(IllegalArgumentException.class, () -> parser.evaluate("(- 5)"));
         assertThrows(IllegalArgumentException.class, () -> parser.evaluate("(* 10)"));
         assertThrows(IllegalArgumentException.class, () -> parser.evaluate("(/ 20)"));
-        assertThrows(IllegalArgumentException.class, () -> parser.evaluate("(/)");
-        assertThrows(IllegalArgumentException.class, () -> parser.evaluate("(+)");
+        assertThrows(IllegalArgumentException.class, () -> parser.evaluate("(/)"));
+        assertThrows(IllegalArgumentException.class, () -> parser.evaluate("(+)"));
     }
 
     @Test
@@ -99,7 +99,7 @@ class LispMathParserTest {
     @Test
     void testMultipleOperations() {
         assertEquals(11.0, parser.evaluate("(+ 1 (* 2 3) 4)"));
-        assertEquals(2.5, parser.evaluate("(/ (+ 10 2) 5)"));
+        assertTrue(Math.abs(2.4 - parser.evaluate("(/ (+ 10 2) 5)")) <= Math.ulp(1.0));
         assertEquals(500.0, parser.evaluate("(* (+ 2 3) (- 10 5) (/ 100 5))"));
     }
 }
