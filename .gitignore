@@ -28,5 +28,7 @@ build/
 .classpath
 .project
 
-# ignore hidden tests!
+# ignore hidden tests source and password, but not the zip!
 src/hiddenTest/
+hidden-test-password.txt
+!.test/.hidden.zip
