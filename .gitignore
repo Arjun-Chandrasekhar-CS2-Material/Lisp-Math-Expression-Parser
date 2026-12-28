@@ -27,3 +27,6 @@ build/
 /bin/
 .classpath
 .project
+
+# ignore hidden tests!
+src/hiddenTest/
