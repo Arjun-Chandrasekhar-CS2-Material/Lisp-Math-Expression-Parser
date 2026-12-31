@@ -13,7 +13,7 @@ import java.util.Stack;
  * - Throws ArithmeticException for division by zero.
  */
 public class LispMathParser {
-    private Stack<Double> operandStack;
+    private Stack<String> operandStack;
     private Stack<String> operatorStack;
 
     /**
